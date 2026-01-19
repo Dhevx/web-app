@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI Tutor",
+  "description": "A high-performance landing page for Lumina, a next-generation AI-powered personalized tutoring platform that adapts to every student's unique learning style.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
